@@ -13,4 +13,4 @@ This website randomly generates color palettes composed of 5 colors. It gives th
 ## What I struggled with
 -Coming up with the logic to randomly generate colors while keeping them relatively harmonious (look good together)
 
--making it so that when the user presses space, a new paletee appears
+-making it so that when the user presses space, a new palette appears
