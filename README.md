@@ -4,7 +4,10 @@ This website randomly generates color palettes composed of 5 colors. It gives th
 ## To go to my website: [https://ndmickma.github.io/CozyStudyCorner/](https://ndmickma.github.io/ColorPalleteGenerator/)
 
 ## What I learned
--I learned about hex codes and random generation logic in javascript.
+-I learned about hex codes
+-how to randomly generate things in javascript
+-how to sync the actual keyboard with the actions on the screen (in my code)
 
 ## What I struggled with
 -Coming up with the logic to randomly generate colors while keeping them relatively harmonious (look good together)
+-making it so that when the user presses space, a new paletee appears
